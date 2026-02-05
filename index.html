@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger ELT - Crafting the Perfect Burger</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <img src="images/burger-complete.png" alt="Burger EL" class="nav-logo">
+                <span class="brand-text">Burger ELT</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-order" href="#menu">Order Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="particles-container" id="particles"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+                    <p class="hero-subtitle">Welcome to</p>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Burger</span>
+                    </h1>
+                    <h1 class="hero-title">ELT</h1>
+                    <p class="hero-description">
+                        Experience the art of burger perfection. Fresh ingredients, bold flavors, 
+                        and unforgettable taste in every bite.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary-custom me-3">Explore Menu</a>
+                        <a href="#contact" class="btn btn-outline-custom">Contact Us</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2 text-center">
+                    <div class="hero-burger-container">
+                        <div class="burger-glow"></div>
+                        <img src="images/burger-complete.png" alt="Delicious Burger" class="hero-burger" id="heroBurger">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="bi bi-chevron-down"></i>
+        </a>
+    </section>
+
+<!-- About Section -->
+<section id="about" class="about-section py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <!-- Image Column -->
+           <div class="col-lg-6 order-2 order-lg-1"> 
+    <div class="about-burger-container">
+        <!-- Glow Effect -->
+        <div class="burger-glow"></div>
+
+        <!-- Main Burger Image -->
+        <img src="images/burger-exploded.png" 
+             alt="Burger Ingredients" 
+             class="about-burger" 
+             id="aboutBurger">
+
+        <!-- Centered Text -->
+        <div class="center-text gradient-text">
+Welcome        </div>
+
+        <!-- Floating Pieces -->
+        <div class="floating-piece piece-1"></div>
+        <div class="floating-piece piece-2"></div>
+        <div class="floating-piece piece-3"></div>
+        <div class="floating-piece piece-4"></div>
+    </div>
+</div>
+
+            
+            <!-- Text Column -->
+            <div class="col-lg-6 order-1 order-lg-2">
+                <p class="section-subtitle">About Us</p>
+                <h2 class="section-title">
+                    Crafting the <span class="gradient-text">Perfect</span> Burger
+                </h2>
+                <div class="about-text">
+                    <p>
+                        At Burger EL, we believe that a great burger is more than just food—it's 
+                        an experience. Our journey began with a simple mission: to create burgers 
+                        that not only satisfy your hunger but also delight your taste buds.
+                    </p>
+                    <p>
+                        Every ingredient is carefully selected, every patty is handcrafted, and 
+                        every burger is assembled with the freshest produce from local farms. 
+                        We don't just make burgers; we create culinary masterpieces.
+                    </p>
+                    <p>
+                        From our signature flame-grilled patties to our secret sauce recipe, 
+                        every detail matters. Come taste the difference that passion and 
+                        quality ingredients make.
+                    </p>
+                </div>
+                
+                <!-- Features Grid -->
+                <div class="row g-3 mt-4">
+                    <div class="col-6">
+                        <div class="feature-card">
+                            <i class="bi bi-fire feature-icon"></i>
+                            <h5>Freshly Grilled</h5>
+                            <p class="small">Our patties are grilled to perfection on open flames.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-6">
+                        <div class="feature-card">
+                            <i class="bi bi-leaf feature-icon"></i>
+                            <h5>Premium Ingredients</h5>
+                            <p class="small">Only the freshest, locally-sourced ingredients.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-6">
+                        <div class="feature-card">
+                            <i class="bi bi-award feature-icon"></i>
+                            <h5>Award Winning</h5>
+                            <p class="small">Recognized for the best burgers in the city.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-6">
+                        <div class="feature-card">
+                            <i class="bi bi-heart feature-icon"></i>
+                            <h5>Made with Love</h5>
+                            <p class="small">Every burger is crafted with passion and care.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Menu Section -->
+<section id="menu" class="menu-section py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <p class="section-subtitle">Our Menu</p>
+            <h2 class="section-title">
+                Signature <span class="gradient-text">Burgers</span>
+            </h2>
+            <p class="section-description">
+                Each burger is crafted with passion, using only the freshest ingredients 
+                and our secret family recipes.
+            </p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="menu-list">
+                    <!-- Menu Item 1 -->
+                    <div class="menu-item" data-aos="fade-right">
+                        <div class="menu-item-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <h4 class="menu-item-title">1. Classic Bacon Burger</h4>
+                                    </div>
+                                    <p class="menu-item-desc">
+                                        Juicy beef patty topped with crispy bacon, cheddar cheese, fresh lettuce, tomato, and our signature sauce.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <span class="menu-rating">
+                                            <i class="bi bi-star-fill"></i> 4.8
+                                        </span>
+                                        <span class="menu-price">1,754 DA</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-add">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 2 -->
+                    <div class="menu-item" data-aos="fade-right" data-aos-delay="100">
+                        <div class="menu-item-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <h4 class="menu-item-title">2. Spicy Jalapeño Burger</h4>
+                                        <i class="bi bi-fire spicy-icon"></i>
+                                    </div>
+                                    <p class="menu-item-desc">
+                                        Fire-grilled patty with fresh jalapeños, pepper jack cheese, spicy mayo, and crispy onion rings.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <span class="menu-rating">
+                                            <i class="bi bi-star-fill"></i> 4.9
+                                        </span>
+                                        <span class="menu-price">2,024 DA</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-add">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 3 -->
+                    <div class="menu-item" data-aos="fade-right" data-aos-delay="200">
+                        <div class="menu-item-content">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <h4 class="menu-item-title">3. Hawaiian Teriyaki Burger</h4>
+                                    </div>
+                                    <p class="menu-item-desc">
+                                        Sweet and savory teriyaki-glazed patty with grilled pineapple, Swiss cheese, and Asian slaw.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <span class="menu-rating">
+                                            <i class="bi bi-star-fill"></i> 4.7
+                                        </span>
+                                        <span class="menu-price">1,889 DA</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-add">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 4 -->
+                    <div class="menu-item" data-aos="fade-right" data-aos-delay="300">
+                        <div class="menu-item-content">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <h4 class="menu-item-title">4. Mushroom Swiss Burger</h4>
+                                    </div>
+                                    <p class="menu-item-desc">
+                                        Sautéed mushrooms, melted Swiss cheese, garlic aioli, and caramelized onions on a brioche bun.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <span class="menu-rating">
+                                            <i class="bi bi-star-fill"></i> 4.6
+                                        </span>
+                                        <span class="menu-price">1,821 DA</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-add">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 5 -->
+                    <div class="menu-item" data-aos="fade-right" data-aos-delay="400">
+                        <div class="menu-item-content">
+                            <span class="popular-badge">POPULAR</span>
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <h4 class="menu-item-title">5. Western BBQ Burger</h4>
+                                    </div>
+                                    <p class="menu-item-desc">
+                                        Smoky BBQ sauce, crispy onion rings, cheddar cheese, and bacon on a toasted sesame bun.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <span class="menu-rating">
+                                            <i class="bi bi-star-fill"></i> 4.8
+                                        </span>
+                                        <span class="menu-price">1,956 DA</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-add">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 6 -->
+                    <div class="menu-item" data-aos="fade-right" data-aos-delay="500">
+                        <div class="menu-item-content">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <h4 class="menu-item-title">6. Southwest Chipotle Burger</h4>
+                                        <i class="bi bi-fire spicy-icon"></i>
+                                    </div>
+                                    <p class="menu-item-desc">
+                                        Chipotle mayo, avocado, pepper jack cheese, pico de gallo, and fresh cilantro lime sauce.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <span class="menu-rating">
+                                            <i class="bi bi-star-fill"></i> 4.9
+                                        </span>
+                                        <span class="menu-price">2,159 DA</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-add">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+
+                
+                <div class="col-12 col-lg-5">
+    <div class="menu-burger-container sticky-top mobile-burger">
+        <div class="burger-glow"></div>
+
+        <img src="images/burger-closeup (1).png" alt="Menu Burger" 
+             class="menu-burger" id="menuBurger">
+<br>
+
+        <h1 class="hero-title text-center">
+            <div class="gradient-text">→ELT←</div>
+        </h1>
+
+        <div class="menu-particle p1"></div>
+        <div class="menu-particle p2"></div>
+        <div class="menu-particle p3"></div>
+    </div>
+</div>
+
+            </div>
+            
+            <div class="text-center mt-5">
+                <p class="text-white-50 mb-3">Want to see our full menu?</p>
+                <button class="btn btn-primary-custom pulse-glow">View Full Menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="particles-container" id="contactParticles"></div>
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle">Contact Us</p>
+                <h2 class="section-title">
+                    Get in <span class="gradient-text">Touch</span>
+                </h2>
+                <p class="section-description">
+                    Have a question or want to place a large order? We'd love to hear from you!
+                </p>
+            </div>
+            
+            <!-- Split Burger Visual -->
+            <div class="split-burger-container">
+                <div class="split-burger-wrapper">
+                    <img src="images/burger-split.png" alt="Burger Left" class="split-burger-left" id="splitBurgerLeft">
+                    <img src="images/burger-split.png" alt="Burger Right" class="split-burger-right" id="splitBurgerRight">
+                    <div class="split-burger-center">
+                        <p class="centere-text">Burger EL</p>
+                        
+                        <p class="center-subtext">Since 2010</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-lg-6">
+                    <div class="contact-info-list">
+                        <div class="contact-info-item" data-aos="fade-right">
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+                            <div>
+                                <p class="contact-label">Address</p>
+                                <p class="contact-value">123 Burger Street, Food City, ORAN</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item" data-aos="fade-right" data-aos-delay="100">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone"></i>
+                            </div>
+                            <div>
+                                <p class="contact-label">Phone</p>
+                                <p class="contact-value">+213 555 123-456</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item" data-aos="fade-right" data-aos-delay="200">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="contact-label">Email</p>
+                                <p class="contact-value">hello@burgerEL.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item" data-aos="fade-right" data-aos-delay="300">
+                            <div class="contact-icon">
+                                <i class="bi bi-clock"></i>
+                            </div>
+                            <div>
+                                <p class="contact-label">Hours</p>
+                                <p class="contact-value">Mon-Sun: 11AM - 10PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                           <div class="social-links mt-4 text-center">
+                </div>
+
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="contact-form-wrapper" data-aos="fade-left">
+                        <form id="contactForm" class="contact-form">
+                            <h3 class="form-title">Send us a Message</h3>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Your Name</label>
+                                <input type="text" class="form-control" name="name" placeholder="ELARBI TOLHI" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" name="email" placeholder="Hadjer@example.com" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" name="message" rows="4" placeholder="Tell us what you think..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary-custom w-100" id="submitBtn">
+                                <span class="btn-text">Send Message</span>
+                                <i class="bi bi-send"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+       <div class="social-links mt-4 text-center">
+    <p class="text-white-50 mb-3">Follow us on social media</p>
+    <div class="d-flex justify-content-center gap-3">
+        <a href="#" class="social-link" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+            <i class="bi bi-twitter-x"></i>
+        </a>
+    </div>
+</div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                    <a href="#home" class="footer-brand d-flex align-items-center justify-content-center justify-content-md-start gap-2">
+                        <img src="images/burger-complete.png" alt="Burger EL" class="footer-logo">
+                        <span class="brand-text">Burger EL</span>
+                    </a>
+                </div>
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    <p class="footer-text">© 2026 Burger ELT. All rights reserved.</p>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link ms-3">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
